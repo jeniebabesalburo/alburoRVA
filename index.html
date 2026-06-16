@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToolShare - Full Screen Adaptive Layout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <input type="checkbox" id="drawer-toggle-state" class="drawer-toggle-checkbox">
+
+    <div class="mobile-drawer-overlay">
+        <div class="drawer-content-card">
+            <div class="drawer-header-row">
+                <span class="drawer-brand-title">Navigation Menu</span>
+                <label for="drawer-toggle-state" class="drawer-close-btn">✕</label>
+            </div>
+            <nav class="mobile-drawer-links-stack">
+                <a href="#" class="drawer-nav-link active">Home</a>
+                <a href="#" class="drawer-nav-link">Dashboard</a>
+                <a href="#" class="drawer-nav-link">My Requests</a>
+                <a href="#" class="drawer-nav-link">My Listings</a>
+                <a href="#" class="drawer-nav-link">Messages</a>
+            </nav>
+        </div>
+    </div>
+
+    <header class="app-header">
+        <div class="header-inner">
+            
+            <label for="drawer-toggle-state" class="mobile-menu-toggle" aria-label="Open Navigation Drawer Menu">
+                <div class="burger-lines-icon">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </label>
+
+            <a href="#" class="brand-logo">
+                <div class="logo-box-graphic">
+                    <div class="css-logo-house"></div>
+                </div>
+                <span>ToolShare</span>
+            </a>
+
+            <nav class="desktop-nav-links">
+                <a href="#" class="nav-item active">Home</a>
+                <a href="#" class="nav-item">Dashboard</a>
+                <a href="#" class="nav-item">My Request</a>
+                <a href="#" class="nav-item">My Listings</a>
+                <a href="#" class="nav-item">Messages</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="notification-bell-widget">
+                    <div class="css-bell-shape"></div>
+                    <span class="notification-badge-dot"></span>
+                </div>
+                
+                <div class="user-profile-widget">
+                    <div class="profile-avatar-graphic">
+                        <div class="css-avatar-head"></div>
+                        <div class="css-avatar-shoulders"></div>
+                    </div>
+                    <span class="profile-name-label">Jenie <small class="chevron-arrow">▼</small></span>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+    <main class="app-workspace-container">
+        
+        <section class="main-content-flow">
+            
+            <div class="hero-presentation-card">
+                <h1 class="hero-main-title">Borrow. Lend.<br><span class="accent-text">Build Community.</span></h1>
+                <p class="hero-subheading-text">Save money, reduce waste, and connect with people nearby</p>
+                
+                <div class="search-engine-strip">
+                    <div class="input-search-block">
+                        <div class="search-magnifier-lens-icon"></div>
+                        <input type="text" placeholder="What tool or equipment do you need?" aria-label="Search items">
+                    </div>
+                    
+                    <div class="search-ui-divider"></div>
+                    
+                    <div class="geo-localization-block">
+                        <div class="geo-pin-vector-shape"></div>
+                        <span class="geo-label-text">Near me</span>
+                    </div>
+                    
+                    <button type="button" class="search-submit-action-btn">Search</button>
+                </div>
+
+                <div class="popular-tags-row">
+                    <span class="tags-prefix-label">Popular searches:</span>
+                    <div class="tags-scroll-container">
+                        <button class="keyword-tag-chip">Drill</button>
+                        <button class="keyword-tag-chip">Ladder</button>
+                        <button class="keyword-tag-chip">Pressure Washer</button>
+                        <button class="keyword-tag-chip">Tent</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-row-headline-block">
+                <h2 class="grid-section-title">Categories</h2>
+                <a href="#" class="section-global-link desktop-only-link">View all</a>
+            </div>
+
+            <div class="categories-carousel-matrix">
+                <div class="category-pill-card active-pill">
+                    <div class="category-avatar-circle">
+                        <div class="category-icon-vector cat-lightning"></div>
+                    </div>
+                    <span class="category-card-label">Power Tools</span>
+                </div>
+                <div class="category-pill-card">
+                    <div class="category-avatar-circle">
+                        <div class="category-icon-vector cat-ladder"></div>
+                    </div>
+                    <span class="category-card-label">Ladders</span>
+                </div>
+                <div class="category-pill-card">
+                    <div class="category-avatar-circle">
+                        <div class="category-icon-vector cat-sprout"></div>
+                    </div>
+                    <span class="category-card-label">Gardening</span>
+                </div>
+                <div class="category-pill-card">
+                    <div class="category-avatar-circle">
+                        <div class="category-icon-vector cat-tent"></div>
+                    </div>
+                    <span class="category-card-label">Outdoor</span>
+                </div>
+                <div class="category-pill-card">
+                    <div class="category-avatar-circle">
+                        <div class="category-icon-vector cat-broom"></div>
+                    </div>
+                    <span class="category-card-label">Cleaning</span>
+                </div>
+            </div>
+
+            <div class="section-row-headline-block">
+                <h2 class="grid-section-title">Nearby Listings</h2>
+                <a href="#" class="section-global-link desktop-only-link">View all</a>
+            </div>
+
+            <div class="listings-dynamic-responsive-grid">
+                <div class="feed-product-listing-card">
+                    <div class="product-visual-media-box bg-gradient-drill">
+                        <div class="tool-vector-drill">
+                            <div class="drill-battery"></div>
+                            <div class="drill-body"></div>
+                            <div class="drill-chuck"></div>
+                        </div>
+                    </div>
+                    <div class="product-metadata-footer-panel">
+                        <div class="meta-headers">
+                            <h3 class="product-item-title">DeWalt Drill</h3>
+                            <span class="product-distance-label">0.3 mi away</span>
+                        </div>
+                        <div class="product-price-rate-badge">₱ 0 / borrow</div>
+                    </div>
+                </div>
+
+                <div class="feed-product-listing-card">
+                    <div class="product-visual-media-box bg-gradient-ladder">
+                        <div class="tool-vector-ladder">
+                            <span></span><span></span><span></span><span></span>
+                        </div>
+                    </div>
+                    <div class="product-metadata-footer-panel">
+                        <div class="meta-headers">
+                            <h3 class="product-item-title">Extension Ladder</h3>
+                            <span class="product-distance-label">0.9 mi away</span>
+                        </div>
+                        <div class="product-price-rate-badge">₱ 120 / day</div>
+                    </div>
+                </div>
+
+                <div class="feed-product-listing-card">
+                    <div class="product-visual-media-box bg-gradient-mower">
+                        <div class="tool-vector-mower">
+                            <div class="mower-handle"></div>
+                            <div class="mower-base"></div>
+                            <div class="mower-wheel wl-1"></div>
+                            <div class="mower-wheel wl-2"></div>
+                        </div>
+                    </div>
+                    <div class="product-metadata-footer-panel">
+                        <div class="meta-headers">
+                            <h3 class="product-item-title">Lawn Mower</h3>
+                            <span class="product-distance-label">0.5 mi away</span>
+                        </div>
+                        <div class="product-price-rate-badge">₱ 0 / borrow</div>
+                    </div>
+                </div>
+
+                <div class="feed-product-listing-card">
+                    <div class="product-visual-media-box bg-gradient-tent">
+                        <div class="scenery-background-wrapper">
+                            <div class="scenery-mountain"></div>
+                            <div class="scenery-tree tree-left"></div>
+                            <div class="scenery-tree tree-right"></div>
+                            <div class="tool-vector-tent">
+                                <div class="tent-flap"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-metadata-footer-panel">
+                        <div class="meta-headers">
+                            <h3 class="product-item-title">Camping Tent</h3>
+                            <span class="product-distance-label">0.3 mi away</span>
+                        </div>
+                        <div class="product-price-rate-badge">₱ 0 / borrow</div>
+                    </div>
+                </div>
+
+                <div class="feed-product-listing-card">
+                    <div class="product-visual-media-box bg-gradient-washer">
+                        <div class="tool-vector-washer">
+                            <div class="washer-frame"></div>
+                            <div class="washer-hose"></div>
+                        </div>
+                    </div>
+                    <div class="product-metadata-footer-panel">
+                        <div class="meta-headers">
+                            <h3 class="product-item-title">Pressure Washer</h3>
+                            <span class="product-distance-label">0.3 mi away</span>
+                        </div>
+                        <div class="product-price-rate-badge">₱ 0 / borrow</div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="mobile-view-all-footer-anchor">View all nearby items</button>
+        </section>
+
+        <aside class="desktop-right-sidebar-panel">
+            
+            <div class="sidebar-info-card welcome-action-widget">
+                <h3 class="sidebar-widget-heading">Welcome back, Jenie!</h3>
+                <p class="sidebar-widget-supporting-text">Make the most of what your community has to offer today.</p>
+                <button class="sidebar-primary-action-btn">+ List an Item</button>
+            </div>
+
+            <div class="sidebar-info-card workflow-guide-widget">
+                <h3 class="sidebar-widget-heading">How It Works</h3>
+                <div class="guide-steps-vertical-stack">
+                    <div class="workflow-step-node">
+                        <div class="step-counter-badge">1</div>
+                        <div class="step-content-node">
+                            <h4>Search</h4>
+                            <p>Find the exact tools or equipment needed in your surrounding geo-radius.</p>
+                        </div>
+                    </div>
+                    <div class="workflow-step-node">
+                        <div class="step-counter-badge">2</div>
+                        <div class="step-content-node">
+                            <h4>Request</h4>
+                            <p>Send instant secure requests to lock down terms with owners.</p>
+                        </div>
+                    </div>
+                    <div class="workflow-step-node">
+                        <div class="step-counter-badge">3</div>
+                        <div class="step-content-node">
+                            <h4>Connect</h4>
+                            <p>Coordinate safe handoffs, accomplish projects, and save together.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar-info-card protection-shield-widget">
+                <div class="shield-flex-container">
+                    <div class="shield-icon-vector-box">
+                        <div class="css-shield-shape"></div>
+                    </div>
+                    <div class="shield-text-node-block">
+                        <h4>Verified & Trusted</h4>
+                        <p>All listings and user nodes feature secure ID verifications.</p>
+                    </div>
+                </div>
+            </div>
+            
+        </aside>
+    </main>
+
+    <nav class="mobile-fixed-app-dock-bar">
+        <a href="#" class="dock-nav-tabitem active">
+            <div class="dock-icon-wrapper"><div class="dock-home-shape"></div></div>
+            <span class="dock-item-label">Home</span>
+        </a>
+        <a href="#" class="dock-nav-tabitem">
+            <div class="dock-icon-wrapper"><div class="dock-search-lens"></div></div>
+            <span class="dock-item-label">Browse</span>
+        </a>
+        
+        <a href="#" class="dock-nav-tabitem structural-floating-fab-action">
+            <div class="fab-circle-wrapper">
+                <div class="dock-fab-plus"></div>
+            </div>
+            <span class="dock-item-label text-semibold">List</span>
+        </a>
+
+        <a href="#" class="dock-nav-tabitem">
+            <div class="dock-icon-wrapper"><div class="dock-request-sheet"></div></div>
+            <span class="dock-item-label">Requests</span>
+        </a>
+        <a href="#" class="dock-nav-tabitem">
+            <div class="dock-icon-wrapper"><div class="dock-message-bubble"></div></div>
+            <span class="dock-item-label">Messages</span>
+        </a>
+    </nav>
+
+</body>
+</html>
